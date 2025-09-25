@@ -6,9 +6,12 @@ import store from "./redux/store.js";
 import { BrowserRouter, HashRouter } from "react-router-dom";
 
 createRoot(document.getElementById("root")).render(
-  <BrowserRouter>
+  
+  <HashRouter>
+
     <Provider store={store}>
       <App />
     </Provider>
-  </BrowserRouter>
+  </HashRouter>
+  
 );
